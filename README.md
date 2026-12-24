@@ -1,5 +1,7 @@
 # Rajarshi Bose (`martianbose`)
 
+[![hg-ci](https://github.com/martianbose/hg/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/martianbose/hg/actions/workflows/ci.yml)
+
 Mathematics & statistics graduate (Carleton University) completing an MSc in Artificial Intelligence at Asia Pacific University (expected March 2027). I build practical ML systems, operational monitors, and constrained simulations with explicit verification gates.
 
 ## Current Build Themes
