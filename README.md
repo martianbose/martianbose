@@ -14,6 +14,6 @@ M.Sc. in Artificial Intelligence candidate (graduating March 2027) and Carleton 
 | `HydroBuffer` | Soil-water physics & forecasting ablations | Python, NumPy, SciPy, Ablation Suite | Reproducible baseline vs. ablation deltas |
 | `stratos-pnr` | Basketball play & decision modeling | Python, Statistical Modeling, Simulation | Lineup/action EV comparisons |
 | `CricketTactix-Pro` | Tactical cricket match-state evaluation | Python, Analytics, Decision Support | Match-phase win-probability tracking |
-| `rankpulse-rec` | Ranking & recommendation evaluation | Python, Retrieval/Ranking Metrics | NDCG/MRR regression tracking |
-| `velo-fraud` | Real-time fraud signal scoring | Python, Streaming/Tabular ML | Precision-recall at fixed FPR |
+| `rankpulse-rec` | Ranking & recommendation evaluation | Python, Retrieval/Ranking Metrics | Smoke fixture (swap for NDCG/MRR tracking) |
+| `velo-fraud` | Real-time fraud signal scoring | Python, Streaming/Tabular ML | Smoke fixture (swap for PR at fixed FPR) |
 | `resume` | Recruiter header, summary & index | Markdown, MIT License, CI Checks | Zero-link, auditable profile artifact |
