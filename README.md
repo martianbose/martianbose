@@ -6,4 +6,14 @@
 M.Sc. in Artificial Intelligence candidate (graduating March 2027) and Carleton Mathematics & Statistics graduate focused on building high-efficiency AI systems that solve real problems. Across hybrid retrieval, LLM latency benchmarks, fine-tuning workflows, and streaming drift checks, I engineer tested software built to hold up under live demand. Drawing on operations experience at Accenture, Apple, and Walmart, I spot bottlenecks early to compound performance gains and drive results-based outcomes.
 
 - **Resume & Summary:** [martianbose/resume](https://github.com/martianbose/resume)
-- **Focus Areas:** Hybrid RAG evaluation, inference benchmarking, fine-tuning pipelines, live drift monitoring
+
+## Start Here
+
+| Repository | Problem Solved | Core Stack | Benchmark / Target Metric |
+| :--- | :--- | :--- | :--- |
+| `HydroBuffer` | Soil-water physics & forecasting ablations | Python, NumPy, SciPy, Ablation Suite | Reproducible baseline vs. ablation deltas |
+| `stratos-pnr` | Basketball play & decision modeling | Python, Statistical Modeling, Simulation | Lineup/action EV comparisons |
+| `CricketTactix-Pro` | Tactical cricket match-state evaluation | Python, Analytics, Decision Support | Match-phase win-probability tracking |
+| `rankpulse-rec` | Ranking & recommendation evaluation | Python, Retrieval/Ranking Metrics | NDCG/MRR regression tracking |
+| `velo-fraud` | Real-time fraud signal scoring | Python, Streaming/Tabular ML | Precision-recall at fixed FPR |
+| `resume` | Recruiter header, summary & index | Markdown, MIT License, CI Checks | Zero-link, auditable profile artifact |
